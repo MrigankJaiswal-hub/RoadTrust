@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import {startCapture,recognitionAvailable,readAnswer} from './app/speech.js';
+import {translate,localizeTree} from './app/i18n.js';
+import {createElement} from 'react';
+let instance,submitted=0,text='',states=[],errors=[],timers=new Map();
+class Recognition{constructor(){instance=this}start(){}stop(){this.onend()}abort(){this.onend()}}
+const host={SpeechRecognition:Recognition,setTimeout:f=>{timers.set(1,f);return 1},clearTimeout:n=>timers.delete(n)};
+assert.equal(recognitionAvailable({}),false);assert.equal(recognitionAvailable(host),true);
+const c=startCapture(host,{language:'hi',onText:x=>text=x,onState:x=>states.push(x),onError:x=>errors.push(x)});
+assert.equal(instance.lang,'hi-IN');assert.equal(instance.continuous,false);
+instance.onresult({results:[Object.assign([{transcript:'इस अलर्ट का कारण समझाओ।'}],{isFinal:true})]});
+assert.equal(text,'इस अलर्ट का कारण समझाओ।');assert.equal(submitted,0);c.cancel();assert.equal(states.at(-1),false);assert.equal(timers.size,0);
+instance.onresult({results:[[{transcript:'late'}]]});assert.notEqual(text,'late');
+startCapture(host,{language:'en',onText:x=>text=x,onState:x=>states.push(x),onError:x=>errors.push(x)});instance.onerror({error:'not-allowed'});assert.match(errors.at(-1),/denied/);assert.equal(states.at(-1),false);
+assert.throws(()=>readAnswer({},'hello','en',()=>{}),/unavailable/);
+assert.throws(()=>readAnswer({speechSynthesis:{getVoices:()=>[]},SpeechSynthesisUtterance:class{}},'hello','hi',()=>{}),/Hindi voice/);
+assert.equal(translate('Overview','hi'),'अवलोकन');assert.equal(translate('wheel_kmh','hi'),'wheel_kmh');
+const option=localizeTree(createElement('option',null,'stale'),'hi');assert.equal(option.props.value,'stale');assert.equal(option.props.children,'पुराना');
+const raw=localizeTree(createElement('pre',null,'Overview'),'hi');assert.equal(raw.props.children,'Overview');
+console.log('Speech adapter and bilingual identity checks passed; no hardware microphone or cloud service used.');

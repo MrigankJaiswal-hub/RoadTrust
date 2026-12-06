@@ -1,0 +1,114 @@
+# /etc/systemd/system/roadtrust.service
+[Unit]
+Description=RoadTrust physical CAN gateway
+After=network.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+User=arduino
+SupplementaryGroups=dialout
+WorkingDirectory=/home/arduino/roadtrust-can
+ExecStart=/usr/bin/python3 -u /home/arduino/roadtrust-can/app.py --can-device /dev/ttyUSB0 --port 8101 --receiver-port 8767 --data-dir /home/arduino/roadtrust-can-data
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=20
+
+[Install]
+WantedBy=multi-user.target
+
+# /etc/systemd/system/roadtrust.service.d/ui-v04.conf
+[Service]
+WorkingDirectory=/home/arduino/roadtrust-can-v04
+ExecStart=
+ExecStart=/usr/bin/python3 -u /home/arduino/roadtrust-can-v04/app.py --can-device /dev/ttyUSB0 --port 8101 --receiver-port 8767 --data-dir /home/arduino/roadtrust-can-data
+
+# /etc/systemd/system/roadtrust.service.d/ui-v05.conf
+[Service]
+WorkingDirectory=/home/arduino/roadtrust-can-v05
+ExecStart=
+ExecStart=/usr/bin/python3 -u /home/arduino/roadtrust-can-v05/app.py --can-device /dev/ttyUSB0 --port 8101 --receiver-port 8767 --data-dir /home/arduino/roadtrust-can-data
+
+# /etc/systemd/system/roadtrust.service.d/ui-v06.conf
+[Service]
+WorkingDirectory=/home/arduino/roadtrust-can-v06
+ExecStart=
+ExecStart=/usr/bin/python3 -u /home/arduino/roadtrust-can-v06/app.py --can-device /dev/ttyUSB0 --port 8101 --receiver-port 8767 --data-dir /home/arduino/roadtrust-can-data
+
+# /etc/systemd/system/roadtrust.service.d/zz-remote-v06.conf
+[Service]
+WorkingDirectory=/home/arduino/roadtrust-can-v06
+ExecStart=
+ExecStart=/usr/bin/python3 -u /home/arduino/roadtrust-can-v06/app.py --can-device /dev/ttyUSB0 --port 8101 --receiver-url https://10.147.70.119:8767/events --tls-dir /home/arduino/roadtrust-gateway-certs --data-dir /home/arduino/roadtrust-can-data
+
+# /etc/systemd/system/roadtrust.service.d/zzz-ec2-01.conf
+[Service]
+WorkingDirectory=/home/arduino/roadtrust-can-v06
+ExecStart=
+ExecStart=/usr/bin/python3 -u /home/arduino/roadtrust-can-v06/app.py --can-device /dev/ttyUSB0 --port 8101 --receiver-url https://3.111.38.201:8767/events --tls-dir /home/arduino/roadtrust-ec2-certs-01 --data-dir /home/arduino/roadtrust-can-data
+
+# /etc/systemd/system/roadtrust.service.d/zzzzz-ui-v08.conf
+[Service]
+WorkingDirectory=/home/arduino/roadtrust-prototype-v08
+ExecStart=
+ExecStart=/usr/bin/python3 -u /home/arduino/roadtrust-prototype-v08/app.py --can-device /dev/ttyUSB0 --port 8101 --receiver-url https://3.111.38.201:8767/events --tls-dir /home/arduino/roadtrust-ec2-certs-01 --data-dir /home/arduino/roadtrust-can-data
+
+# /etc/systemd/system/roadtrust.service.d/zzzzzz-recovery-v09.conf
+[Service]
+Restart=always
+RestartSec=3
+
+# /etc/systemd/system/roadtrust-health-publisher.service
+[Unit]
+Description=RoadTrust gateway health snapshot publisher
+After=roadtrust.service
+Wants=roadtrust.service
+
+[Service]
+Type=simple
+User=arduino
+ExecStart=/usr/bin/python3 -u /home/arduino/roadtrust-health-publisher.py
+Restart=on-failure
+RestartSec=2
+UMask=0027
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target
+
+# /etc/systemd/system/roadtrust-mcu-autostart.service
+[Unit]
+Description=Start RoadTrust MCU monitoring application
+Wants=docker.service arduino-router.service arduino-app-cli.service
+After=docker.service arduino-router.service arduino-app-cli.service
+StartLimitIntervalSec=0
+
+[Service]
+Type=oneshot
+User=arduino
+Environment=HOME=/home/arduino
+WorkingDirectory=/home/arduino
+ExecStart=/usr/bin/arduino-app-cli app start /home/arduino/ArduinoApps/roadtrust-mcu-monitor --no-prepare
+RemainAfterExit=yes
+Restart=on-failure
+RestartSec=10
+TimeoutStartSec=180
+
+[Install]
+WantedBy=multi-user.target
+
+# /etc/systemd/system/roadtrust-replay.service
+[Unit]
+Description=RoadTrust isolated replay workspace
+After=network.target
+
+[Service]
+Type=simple
+User=arduino
+WorkingDirectory=/home/arduino/roadtrust-prototype-v08
+ExecStart=/usr/bin/python3 -u /home/arduino/roadtrust-prototype-v08/app.py --port 8102 --receiver-port 8768 --data-dir /home/arduino/roadtrust-replay-data
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

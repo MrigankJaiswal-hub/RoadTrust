@@ -1,0 +1,4 @@
+name: roadtrust-mcu-monitor
+description: RoadTrust MCU heartbeat timeout bench test
+ports: []
+bricks: []

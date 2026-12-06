@@ -1,0 +1,27 @@
+{
+  "source_capture": "RoadTrust-release-20261206-002406",
+  "scope": "Verified code import only; runtime databases and credentials excluded; live installation unchanged.",
+  "archives": [
+    {
+      "role": "unoq",
+      "archive": "unoq-20261205T185420Z.tar.gz",
+      "archive_sha256": "0c8ce7453fd99f11959243ef036978daab60f9d776833fb383650c6044842dec",
+      "verified_manifest_files": 123,
+      "imported_files": 107
+    },
+    {
+      "role": "receiver",
+      "archive": "receiver-20261205T185443Z.tar.gz",
+      "archive_sha256": "07b5e4a620544da241e2e6595707ab360b56c934b667f1dcbbddeb207e47994c",
+      "verified_manifest_files": 27,
+      "imported_files": 21
+    },
+    {
+      "role": "viewer",
+      "archive": "laptop-viewer.tar.gz",
+      "archive_sha256": "76fd8a119243c17f0ced0e0242916686f9798f682806beb3aec49a4480c3f8dc",
+      "verified_manifest_files": 6,
+      "imported_files": 4
+    }
+  ]
+}

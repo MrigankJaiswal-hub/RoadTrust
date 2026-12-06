@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "created_at_unix": 1795859172.157662,
+  "scope": "Two local processes over loopback TCP with generated inputs; no UNO Q, physical CAN, separate-machine or Wi-Fi validation claim. Certificates temporary and excluded.",
+  "checks": [
+    {
+      "name": "authorised_client",
+      "passed": true
+    },
+    {
+      "name": "deployment_admission_probe",
+      "passed": true
+    },
+    {
+      "name": "missing_client_certificate_rejected",
+      "passed": true
+    },
+    {
+      "name": "foreign_ca_client_rejected",
+      "passed": true
+    },
+    {
+      "name": "wrong_server_hostname_rejected",
+      "passed": true
+    },
+    {
+      "name": "endpoint_outage_queues_event_while_api_runs",
+      "passed": true,
+      "event_id": "a5ff53f8-5643-4e9f-bfad-fb7d8e3483c9",
+      "pending": 1
+    },
+    {
+      "name": "gateway_process_restart_preserves_pending_ids",
+      "passed": true,
+      "retained_pending_ids": [
+        "a5ff53f8-5643-4e9f-bfad-fb7d8e3483c9"
+      ]
+    },
+    {
+      "name": "authenticated_checkpoint_receipts_and_content_digests",
+      "passed": true
+    },
+    {
+      "name": "recovery_and_ack_loss_retry_deduplication",
+      "passed": true,
+      "recovery_observed_s": 0.863,
+      "unique_rows_for_test_event": 1,
+      "duplicate_attempts_recorded": 1
+    },
+    {
+      "name": "event_id_content_conflict_rejected",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

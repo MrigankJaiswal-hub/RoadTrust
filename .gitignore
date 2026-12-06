@@ -1,0 +1,32 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*certs*/
+*cert-authority*/
+credentials/
+secrets/
+.ssh/
+# Runtime databases
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
+# Dependencies and build caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.next/
+# Raw recordings and full machine captures
+*.mkv
+*.mp4
+*.pcap
+*.pcapng
+*.tar.gz
+*.tgz

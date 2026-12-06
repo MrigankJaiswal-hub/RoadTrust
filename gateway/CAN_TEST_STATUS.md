@@ -1,0 +1,1 @@
+Software validation: 32 unittest tests passed; JavaScript syntax checked. End-to-end subprocess app test passed with 100 serial pseudo-terminal frames, physical source alert, and stale-state fallback after input stops. No access to the user UNO Q or adapters in this environment: real hardware acceptance remains pending.

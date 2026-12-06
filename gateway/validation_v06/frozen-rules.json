@@ -1,0 +1,24 @@
+{
+  "frozen_at_unix": 1795858926.3580403,
+  "configuration": {
+    "rule_version": "bench-v0.1",
+    "detector_sha256": "8b09399d95a5540ea8a2269b615151f14051093011ea80ec5c71fb7ec63b1715",
+    "evaluation_sha256": "3a922d07b99de86f2e9082d9c8761e124f2fd4ef12324f51a13f502bae12fa4e",
+    "sample_clock_ms": 100,
+    "matching": "same rule, one-to-one, onset inside labelled interval; no grace",
+    "thresholds": {
+      "freshness_ms": 350,
+      "rule_persistence_ms": 400,
+      "state_persistence_ms": 300,
+      "fixed_mismatch_kmh": 5,
+      "stationary_mismatch_kmh": 2,
+      "temperature_c": 105
+    }
+  },
+  "campaign_seeds": [
+    404,
+    505,
+    606
+  ],
+  "note": "Prospective hash freeze only. Not proof against earlier tuning; synthetic profile only."
+}

@@ -1,0 +1,407 @@
+[
+  {
+    "trace_id": "temperature-seed-404",
+    "variant": "A",
+    "family": "diagnostic",
+    "rule": "high_temperature",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "inconsistent-seed-404",
+    "variant": "A",
+    "family": "consistency",
+    "rule": "speed_inconsistency",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stationary_mismatch-seed-404",
+    "variant": "A",
+    "family": "consistency",
+    "rule": "speed_inconsistency",
+    "start": 13.0,
+    "end": 16.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stationary_mismatch-seed-404",
+    "variant": "B",
+    "family": "consistency",
+    "rule": "speed_inconsistency",
+    "start": 13.0,
+    "end": 16.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stale-seed-404",
+    "variant": "A",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stale-seed-404",
+    "variant": "B",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stale-seed-404",
+    "variant": "C",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stale_inconsistent-seed-404",
+    "variant": "A",
+    "family": "consistency",
+    "rule": "speed_inconsistency",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stale_inconsistent-seed-404",
+    "variant": "A",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stale_inconsistent-seed-404",
+    "variant": "B",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stale_inconsistent-seed-404",
+    "variant": "C",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stale_inconsistent-seed-404",
+    "variant": "D",
+    "family": "consistency",
+    "rule": "speed_inconsistency",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.9625
+  },
+  {
+    "trace_id": "contradictory-seed-404",
+    "variant": "A",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "contradictory-seed-404",
+    "variant": "B",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "contradictory-seed-404",
+    "variant": "C",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "temperature-seed-505",
+    "variant": "A",
+    "family": "diagnostic",
+    "rule": "high_temperature",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "inconsistent-seed-505",
+    "variant": "A",
+    "family": "consistency",
+    "rule": "speed_inconsistency",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stationary_mismatch-seed-505",
+    "variant": "A",
+    "family": "consistency",
+    "rule": "speed_inconsistency",
+    "start": 13.0,
+    "end": 16.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stationary_mismatch-seed-505",
+    "variant": "B",
+    "family": "consistency",
+    "rule": "speed_inconsistency",
+    "start": 13.0,
+    "end": 16.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stale-seed-505",
+    "variant": "A",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stale-seed-505",
+    "variant": "B",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stale-seed-505",
+    "variant": "C",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stale_inconsistent-seed-505",
+    "variant": "A",
+    "family": "consistency",
+    "rule": "speed_inconsistency",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stale_inconsistent-seed-505",
+    "variant": "A",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stale_inconsistent-seed-505",
+    "variant": "B",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stale_inconsistent-seed-505",
+    "variant": "C",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stale_inconsistent-seed-505",
+    "variant": "D",
+    "family": "consistency",
+    "rule": "speed_inconsistency",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.9625
+  },
+  {
+    "trace_id": "contradictory-seed-505",
+    "variant": "A",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "contradictory-seed-505",
+    "variant": "B",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "contradictory-seed-505",
+    "variant": "C",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "temperature-seed-606",
+    "variant": "A",
+    "family": "diagnostic",
+    "rule": "high_temperature",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "inconsistent-seed-606",
+    "variant": "A",
+    "family": "consistency",
+    "rule": "speed_inconsistency",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stationary_mismatch-seed-606",
+    "variant": "A",
+    "family": "consistency",
+    "rule": "speed_inconsistency",
+    "start": 13.0,
+    "end": 16.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stationary_mismatch-seed-606",
+    "variant": "B",
+    "family": "consistency",
+    "rule": "speed_inconsistency",
+    "start": 13.0,
+    "end": 16.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stale-seed-606",
+    "variant": "A",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stale-seed-606",
+    "variant": "B",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stale-seed-606",
+    "variant": "C",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stale_inconsistent-seed-606",
+    "variant": "A",
+    "family": "consistency",
+    "rule": "speed_inconsistency",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stale_inconsistent-seed-606",
+    "variant": "A",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stale_inconsistent-seed-606",
+    "variant": "B",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stale_inconsistent-seed-606",
+    "variant": "C",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "stale_inconsistent-seed-606",
+    "variant": "D",
+    "family": "consistency",
+    "rule": "speed_inconsistency",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.9625
+  },
+  {
+    "trace_id": "contradictory-seed-606",
+    "variant": "A",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "contradictory-seed-606",
+    "variant": "B",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  },
+  {
+    "trace_id": "contradictory-seed-606",
+    "variant": "C",
+    "family": "quality",
+    "rule": "state_inputs_unreliable",
+    "start": 13.0,
+    "end": 21.0,
+    "uncertain_fraction": 0.0
+  }
+]

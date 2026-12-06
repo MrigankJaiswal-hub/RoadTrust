@@ -1,0 +1,45 @@
+import {cloneElement,isValidElement} from 'react';
+export const hindi={
+'Overview':'अवलोकन','Evidence':'साक्ष्य','Diagnostics':'निदान','Experiments':'प्रयोग','Replay & controls':'रीप्ले और नियंत्रण','Applications':'उपयोग','Coverage':'जाँच कवरेज','AI investigator':'AI जाँच सहायक',
+'Mission Control':'मिशन कंट्रोल','Mission control':'मिशन कंट्रोल','Present':'प्रस्तुति','Exit presentation':'प्रस्तुति बंद करें','API connected':'API जुड़ा है','API disconnected':'API डिस्कनेक्ट है','Snapshot':'स्नैपशॉट',
+'INPUT SOURCE':'इनपुट स्रोत','PHYSICAL CAN':'भौतिक CAN','LABELLED REPLAY':'लेबल वाला रीप्ले','GENERATED BENCH':'जनरेटेड बेंच','session time':'सत्र का समय','Input source':'इनपुट स्रोत','Input processing':'इनपुट प्रोसेसिंग',
+'Current process · updates every second':'वर्तमान प्रक्रिया · हर सेकंड अपडेट','EVIDENCE PIPELINE':'साक्ष्य प्रवाह','CAN acquisition':'CAN अधिग्रहण','Edge decision':'एज निर्णय','Local evidence':'स्थानीय साक्ष्य','Receiver delivery':'रिसीवर डिलीवरी',
+'CURRENT SESSION':'वर्तमान सत्र','All inputs ready for analysis':'विश्लेषण के लिए सभी इनपुट तैयार','Input quality needs attention':'इनपुट गुणवत्ता की जाँच आवश्यक','Condition requires review':'स्थिति की समीक्षा आवश्यक','Gateway unreachable':'गेटवे उपलब्ध नहीं','Inspect gateway':'गेटवे देखें',
+'Operating state':'संचालन अवस्था','Delivery queue':'डिलीवरी कतार','Event delivery':'इवेंट डिलीवरी','Signal intelligence':'सिग्नल विश्लेषण','Compare signal agreement; hover to inspect exact readings.':'सिग्नल की तुलना करें; सटीक रीडिंग के लिए पॉइंटर ले जाएँ।',
+'Last 30 seconds':'पिछले 30 सेकंड','Last 60 seconds':'पिछले 60 सेकंड','Chart time window':'चार्ट की अवधि','Gaps indicate stale inputs':'अंतराल पुराने इनपुट दिखाते हैं','Gateway & delivery':'गेटवे और डिलीवरी','Acquisition and uploads operate independently.':'डेटा अधिग्रहण और अपलोड स्वतंत्र रूप से चलते हैं।',
+'CAN adapter':'CAN अडैप्टर','Dashboard API':'डैशबोर्ड API','Upload worker':'अपलोड प्रक्रिया','Transport':'परिवहन','Pause uploads':'अपलोड रोकें','Resume uploads':'अपलोड फिर शुरू करें','Pauses event delivery. CAN detection continues. Wi-Fi stays connected.':'इवेंट डिलीवरी रुकती है। CAN डिटेक्शन जारी रहता है। Wi-Fi जुड़ा रहता है।',
+'Reported speed':'रिपोर्ट की गई गति','Wheel speed':'पहिए की गति','Acceleration':'त्वरण','Brake':'ब्रेक','Temperature':'तापमान','Fresh':'ताज़ा','Stale · last known':'पुराना · अंतिम ज्ञात मान','No input':'इनपुट नहीं',
+'Recent evidence':'हाल के साक्ष्य','Saved alerts are historical evidence. Active conditions are labelled separately.':'सहेजे गए अलर्ट ऐतिहासिक साक्ष्य हैं। सक्रिय स्थितियाँ अलग चिन्हित हैं।','View all':'सभी देखें','Current session':'वर्तमान सत्र','Active conditions':'सक्रिय स्थितियाँ','All sessions':'सभी सत्र','Decision context':'निर्णय का संदर्भ','No active rules':'कोई सक्रिय नियम नहीं',
+'Event / rule':'इवेंट / नियम','Session time':'सत्र का समय','Condition now':'वर्तमान स्थिति','Delivery':'डिलीवरी','Inspect':'देखें','Active episode':'सक्रिय घटना','Historical':'ऐतिहासिक','Earlier session':'पिछला सत्र','Acknowledged':'प्राप्ति स्वीकार','Queued':'कतार में','At alert:':'अलर्ट के समय:',
+'Evidence explorer':'साक्ष्य खोज','Export filtered':'फ़िल्टर किए साक्ष्य निर्यात करें','Search evidence':'साक्ष्य खोजें','Search rule, state, event or session…':'नियम, अवस्था, इवेंट या सत्र खोजें…','Filter session':'सत्र फ़िल्टर','Filter family':'श्रेणी फ़िल्टर','Filter delivery':'डिलीवरी फ़िल्टर','All families':'सभी श्रेणियाँ','All delivery states':'सभी डिलीवरी स्थितियाँ','No events match this view.':'इस दृश्य में कोई मिलान वाला इवेंट नहीं।',
+'Saved alert evidence':'सहेजे गए अलर्ट के साक्ष्य','Saved historical evidence':'सहेजे गए ऐतिहासिक साक्ष्य','Reliable inputs':'विश्वसनीय इनपुट','Unreliable inputs':'अविश्वसनीय इनपुट','Source':'स्रोत','Session':'सत्र','Trace':'ट्रेस','Saved at':'सहेजने का समय','Condition → alert':'स्थिति → अलर्ट','Event ID':'इवेंट ID','Frame window':'फ़्रेम विंडो','Investigation context':'जाँच का संदर्भ','Signal':'सिग्नल','Saved value':'सहेजा गया मान','Age':'आयु','Export evidence':'साक्ष्य निर्यात करें','Raw record & frame window':'मूल रिकॉर्ड और फ़्रेम विंडो','Close evidence':'साक्ष्य बंद करें',
+'Backend & persistence':'बैकएंड और स्थायी संग्रह','State':'अवस्था','Bitrate':'बिटरेट','Frames parsed':'पढ़े गए फ़्रेम','Queue drops':'कतार में छूटे फ़्रेम','Unknown IDs':'अज्ञात ID','Serial invalid':'अमान्य सीरियल','Last frame age':'अंतिम फ़्रेम की आयु','Device':'उपकरण','Not configured':'कॉन्फ़िगर नहीं','No frames':'फ़्रेम नहीं','Waiting':'प्रतीक्षा','Receiving':'प्राप्त हो रहा है','Stale':'पुराना','Detector comparison':'डिटेक्टर तुलना','Delivery audit':'डिलीवरी ऑडिट','Local time':'स्थानीय समय','Action':'क्रिया',
+'Replay workspace':'रीप्ले कार्यक्षेत्र','Load trace':'ट्रेस लोड करें','Replay scenario':'रीप्ले परिदृश्य','Trace seed':'ट्रेस सीड','Upload labelled JSON trace':'लेबल वाला JSON ट्रेस अपलोड करें','Upload trace':'ट्रेस अपलोड करें','Play':'चलाएँ','Pause':'रोकें','Step 100 ms':'100 ms आगे बढ़ाएँ','Playback speed':'चलाने की गति','Generated mode':'जनरेटेड मोड','Evaluate loaded trace':'लोड किए ट्रेस का मूल्यांकन','Download trace example':'ट्रेस उदाहरण डाउनलोड करें','Evidence boundaries':'साक्ष्य की सीमाएँ','Ground truth':'वास्तविक लेबल','Start':'शुरू','End':'अंत',
+'normal':'सामान्य','temperature':'तापमान','inconsistent':'असंगत','stale':'पुराना','rate':'दर','stationary mismatch':'स्थिर अवस्था में असंगति','stale inconsistent':'पुराने इनपुट में असंगति','contradictory':'विरोधाभासी',
+'Playing':'चल रहा है','Paused':'रुका है','Connected':'जुड़ा है','connected':'जुड़ा है','offline':'ऑफ़लाइन','recovering':'बहाल हो रहा है','retrying':'फिर प्रयास हो रहा है','checking':'जाँच जारी है','cruising':'समान गति','accelerating':'गति बढ़ रही है','braking':'ब्रेक लग रहा है','stationary':'स्थिर','uncertain':'अनिश्चित',
+'High temperature':'उच्च तापमान','speed inconsistency':'गति की असंगति','Operating state uncertain':'संचालन अवस्था अनिश्चित','Evaluate the detector tradeoffs':'डिटेक्टर के लाभ और सीमाएँ जाँचें','Run 24 reserved-seed journeys':'24 आरक्षित-सीड यात्राएँ चलाएँ','Export CSV':'CSV निर्यात','Export JSON':'JSON निर्यात','Evaluation family':'मूल्यांकन श्रेणी','Precision':'प्रिसिशन','Recall':'रिकॉल','Variant':'वैरिएंट','False alerts / normal hour':'सामान्य घंटे में गलत अलर्ट','p95 detection latency':'p95 पहचान समय','Uncertain fraction':'अनिश्चित समय का अनुपात',
+'Practical applications':'व्यावहारिक उपयोग','Fleet maintenance':'फ्लीट रखरखाव','Diagnostics teams':'निदान टीम','Gateway developers':'गेटवे डेवलपर','Presentation sequence':'प्रस्तुति क्रम','Toggle color theme':'रंग थीम बदलें',
+'Inspect signals, understand the decision and follow the evidence to its receiver.':'सिग्नल देखें, निर्णय समझें और साक्ष्य की रिसीवर तक डिलीवरी जाँचें।','Inspect the evidence behind every gateway decision.':'हर गेटवे निर्णय के पीछे के साक्ष्य देखें।','GATEWAY WORKSPACE':'गेटवे कार्यक्षेत्र','CONNECTED VEHICLE DIAGNOSTICS & SECURITY':'कनेक्टेड वाहन निदान और सुरक्षा',
+'All required signals are fresh. Detector D can evaluate operating state and signal consistency.':'सभी आवश्यक सिग्नल ताज़ा हैं। डिटेक्टर D संचालन अवस्था और सिग्नल संगति की जाँच कर सकता है।',
+'Analyze with assistant':'सहायक से विश्लेषण','Open coverage':'कवरेज देखें','Decision timeline':'निर्णय समयरेखा','Eligible':'जाँच संभव','Unavailable':'जाँच अनुपलब्ध','Unobserved':'अभी अवलोकन नहीं','Operating state':'संचालन अवस्था','Speed consistency':'गति की संगति','Temperature threshold':'तापमान सीमा','Input timing':'इनपुट का समय',
+};
+export function translate(text,lang){if(lang!=='hi'||typeof text!=='string')return text;const trim=text.trim();return hindi[trim]?text.replace(trim,hindi[trim]):text;}
+// Translate visible strings and labels without changing canonical IDs, values or callbacks.
+export function localizeTree(node,lang){
+ if(lang!=='hi')return node;
+ if(typeof node==='string')return translate(node,lang);
+ if(Array.isArray(node))return node.map(x=>localizeTree(x,lang));
+ if(!isValidElement(node))return node;
+ if(node.type==='pre'||node.type==='code'||node.props['data-canonical'])return node;
+ const props={};for(const k of ['title','subtitle','placeholder','aria-label'])if(typeof node.props[k]==='string')props[k]=translate(node.props[k],lang);
+ if(node.type==='option'&&node.props.value===undefined&&typeof node.props.children==='string')props.value=node.props.children;
+ if(node.props.children!==undefined)props.children=localizeTree(node.props.children,lang);
+ return cloneElement(node,props);
+}
+export function reasonText(reason,lang='en'){
+ const sig={wheel_kmh:'पहिए की गति',speed_kmh:'रिपोर्ट की गई गति',accel_mps2:'त्वरण',brake:'ब्रेक',temperature_c:'तापमान'};
+ if(reason.code==='input_unavailable')return lang==='hi'?(sig[reason.signal]||reason.signal)+' गायब है या 350 ms से पुराना है':reason.signal+' is missing or older than 350 ms';
+ if(reason.code==='state_settling')return lang==='hi'?'अवस्था स्थिर होने की प्रतीक्षा':'Waiting for operating state to settle';
+ if(reason.code==='contradictory_state_inputs')return lang==='hi'?'ब्रेक और त्वरण इनपुट में विरोध':'Brake and acceleration inputs contradict';
+ return reason.code;
+}

@@ -1,0 +1,2 @@
+# Version 0.5 validation
+Production export successful. All 32 Python tests passed. Headless Chromium verified session summary, all three evidence scope filters, chart hover values, theme toggle, mobile document overflow and no JavaScript errors. Physical CAN acceptance remains to be performed on the UNO Q after installation. No changes to detection rules or CAN transmission behavior were made. Active labels mean the saved rule is currently active in the same session; they do not track individual incident lifecycles.

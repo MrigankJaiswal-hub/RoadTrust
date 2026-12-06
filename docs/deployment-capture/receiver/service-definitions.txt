@@ -1,0 +1,22 @@
+# /etc/systemd/system/roadtrust-receiver.service
+[Unit]
+Description=RoadTrust mutual TLS evidence receiver
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/roadtrust-receiver
+ExecStart=/usr/bin/python3 -u /home/ubuntu/roadtrust-receiver/receiver.py --bind 0.0.0.0 --port 8767 --tls-dir /home/ubuntu/roadtrust-receiver/receiver-certs --data-dir /home/ubuntu/roadtrust-receiver/receiver-data-ec2-01
+Restart=on-failure
+RestartSec=5
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target
+
+# /etc/systemd/system/roadtrust-receiver.service.d/20-hardened.conf
+[Service]
+ExecStart=
+ExecStart=/usr/bin/python3 -u /home/ubuntu/roadtrust-receiver/receiver_hardened.py --bind 0.0.0.0 --port 8767 --tls-dir /home/ubuntu/roadtrust-receiver/receiver-certs --data-dir /home/ubuntu/roadtrust-receiver/receiver-data-ec2-01
